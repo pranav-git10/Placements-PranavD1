@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import tensorflow as tf; print\\(tf.__version__\\)\")",
+      "Bash(python3 /Users/menapranavkumar/.claude/jobs/683cd5ff/tmp/build_nb.py supercapacitor_extraction_pipeline.ipynb)",
+      "Bash(python3 /Users/menapranavkumar/.claude/jobs/683cd5ff/tmp/validate_nb.py supercapacitor_extraction_pipeline.ipynb)"
+    ]
+  }
+}
